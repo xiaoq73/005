@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Toronto Adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-decoration"></div>
+
+    <!-- Panda Decorations -->
+    <img src="assets/panda.png" alt="Cute Panda" class="panda-deco panda-bottom-left">
+    <img src="assets/red_panda.png" alt="Cute Red Panda" class="panda-deco panda-bottom-right">
+    <img src="assets/red_panda_playing.png" alt="Playing Red Panda" class="panda-deco panda-top-right">
+    <img src="assets/panda_eating.png" alt="Eating Panda" class="panda-deco panda-eating">
+
+    <img src="assets/bamboo.png" alt="Bamboo" class="bamboo-deco bamboo-top-left">
+    <img src="assets/bamboo.png" alt="Bamboo" class="bamboo-deco bamboo-top-right">
+
+    <header id="main-header" class="main-header active-slide">
+        <div class="header-content">
+            <h1 class="title">Our Toronto Adventure</h1>
+            <h2 class="subtitle">A Day with Winnie</h2>
+            <p class="date">November 22, 2025</p>
+            <button id="start-btn" class="btn btn-primary pulse">Begin Our Journey</button>
+        </div>
+    </header>
+
+    <main id="slideshow-container" class="slideshow-container">
+        <!-- Slides will be injected here by JS -->
+    </main>
+
+    <div id="navigation-controls" class="navigation-controls hidden">
+        <button id="prev-btn" class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <div id="progress-indicator" class="progress-indicator">Stop 1 of 9</div>
+        <button id="next-btn" class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <footer id="main-footer" class="main-footer hidden">
+        <div class="footer-content">
+            <img src="assets/panda_sleeping.png" alt="Sleeping Panda"
+                style="width: 180px; margin-bottom: 1rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));">
+            <h3>Our Journey Complete</h3>
+            <p>I can't wait to make these memories with you.</p>
+            <div class="heart-animation">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <button id="replay-btn" class="btn btn-secondary">Replay Journey</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
